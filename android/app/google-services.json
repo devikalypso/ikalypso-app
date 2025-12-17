@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "850713541305",
+    "project_id": "ikalypso-69ebf",
+    "storage_bucket": "ikalypso-69ebf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:850713541305:android:f4d600e71787080718f968",
+        "android_client_info": {
+          "package_name": "com.example.analyze_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClr_kG__OFVdFw5kbcmAtnZT4qsQMbY3g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
